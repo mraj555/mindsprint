@@ -2,6 +2,8 @@
 
 A multiple-choice quiz application built with Flutter and **Clean Architecture**. Users answer timed questions, track their score in real time, and view a percentage-based result at the end.
 
+> **Note:** This complete app was built using **Cursor AI IDE** — without writing any line of code manually.
+
 ---
 
 ## Tech Stack
